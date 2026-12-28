@@ -49,6 +49,10 @@ are greyed out in the window; everything else still runs.
 
 See `docs/` for full instructions.
 
+## Citation
+
+Fenghui Yuan. (2026). CombiML v1.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25701634
+
 ## Contact
 
 Fenghui Yuan (fyuan@umn.edu)
